@@ -15,7 +15,7 @@ Create an Excel sheet and analyze each website from my perspective:
 
 ### 3. AI-Based Criteria
 
-Use tools like ChatGPT and Google Gemini to find research criteria
+Use tools like ChatGPT and Google Gemini to find research criteria.
 
 ### 4. Advanced Analysis
 
