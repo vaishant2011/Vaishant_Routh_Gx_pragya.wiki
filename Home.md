@@ -51,7 +51,6 @@ LogiQids Finals competition
 
     - LogiQids Competition – finalist (2025-26)
 
+    - HCL Jigsaw Competition – semifinalist (2024-25)     
 
-    - HCL Jigsaw Competition – semifinalist (2024-25)
-
-
+   
