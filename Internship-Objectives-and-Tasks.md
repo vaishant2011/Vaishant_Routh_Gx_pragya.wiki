@@ -31,7 +31,7 @@ Give a total and refined output from the research analysis:
 
 ### 6. Personal Web Design
 
-Create my own theme based on good features:
+Create my own theme  with help of mentor based on good features:
 
 * Simple layout
 * Clean design
