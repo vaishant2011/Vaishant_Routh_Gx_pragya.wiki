@@ -1,13 +1,14 @@
 ## Day wise plan of how I will progress throughout the internship
 
-### 1. Monday -
-* Complete Tasks 1 & 2 
 
-### 2. Tuesday - 
-* Complete Task 3 and do half of research analysis of Task 4.
-
-### 3. Wednesday - 
-* Complete rest of Task 4. 
-
-### 4. Thursday & Friday - 
-* Complete AI modelling in Task 5. 
+***
+ 
+| Days | Work |
+| -------- | -------- | 
+| Monday | Complete Task 1 |
+| Tuesday | Complete some part of Task 2 | 
+| Wednesday | Complete Task 2 and start with Task 3         |
+| Thursday |   Complete Task 3 and start with Task 4   |
+| Friday |   Complete Task 4         |
+| Saturday | Start with Task 5  |
+| Sunday | Complete Task 5|
