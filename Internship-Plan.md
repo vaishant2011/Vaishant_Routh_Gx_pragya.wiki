@@ -3,12 +3,11 @@
 
 ***
  
-| Days | Work |
-| -------- | -------- | 
-| Monday | Complete Task 1 |
-| Tuesday | Complete some part of Task 2 | 
-| Wednesday | Complete Task 2 and start with Task 3         |
-| Thursday |   Complete Task 3 and start with Task 4   |
-| Friday |   Complete Task 4         |
-| Saturday | Start with Task 5  |
-| Sunday | Complete Task 5|
+| Days | Phase | Description |
+| -------- | -------- | ------- |
+| Monday | Data Acquisition  | Visit 5–6 laptop company websites. |
+| Tuesday | Basic Analysis | Create an Excel sheet and analyze each website from my perspective. |
+| Wednesday | Criteria  Scoping | Use AI websites to find research criteria. |
+| Thursday | Advanced Analysis | Re-analyze websites using these criteria and update my Excel sheet. |
+| Friday |   Final Output | Documenting of my research work. |
+| Saturday | AI modelling | With help of sir create a personal AI website. |
