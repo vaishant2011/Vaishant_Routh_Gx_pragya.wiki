@@ -1,8 +1,39 @@
-## Internship Tasks and Objectives
+# Internship Tasks and Objectives
 
-Tasks :-
-1. Go to 5-6 websites of laptop selling companies. Lenovo, apple, acer, etc.)
-2. In excel sheet, do a research analysis (in my point of view) of pros and cons about my study in these websites.
-3. In AI websites such as - Chatgpt, Gemini, etc. find out the criteria to get researched output from the websites.
-4. According to these criteria, do again a advanced research analysis of these company websites and at the end document an output from the excel sheet.
-5. Based the attributes which I consider good, create my personal web design theme which I can use for my personal future website development.
+## Laptop Website Research & Web Design Task
+
+### 1. Website Study  
+   
+Visit 5–6 laptop company websites like Lenovo, Apple Inc., Acer Inc., etc.
+
+### 2. Basic Analysis (Excel) 
+
+Create an Excel sheet and analyze each website from my perspective:
+
+* Pros & Cons
+* Basic Information
+
+### 3. AI-Based Criteria
+
+Use tools like ChatGPT and Google Gemini to find research criteria
+
+### 4. Advanced Analysis
+
+Re-analyze websites using these criteria and update my Excel sheet and also give ratings ( out of 10 ).
+
+### 5. Documenting
+
+Give a total and refined output from the research analysis:
+
+* Best website
+* Most user-friendly
+* Key findings
+
+### 6. Personal Web Design
+
+Create my own theme based on good features:
+
+* Simple layout
+* Clean design
+* Easy navigation
+
