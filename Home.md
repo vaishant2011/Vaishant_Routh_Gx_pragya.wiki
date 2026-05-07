@@ -7,7 +7,7 @@ Welcome to the Vaishant_Routh_Gx_pragya wiki!
 
 ***
 
- ###  🔭 I’m currently studying in Class1 10 in The Orchid School.
+ ###  🔭 I’m currently studying in Class 10 in The Orchid School.
 
 ***
 
