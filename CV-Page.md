@@ -1,5 +1,3 @@
-Welcome to the Vaishant_Routh_Gx_pragya wiki!
-
 ## Internship CV
 
 # **Vaishant Routh**
