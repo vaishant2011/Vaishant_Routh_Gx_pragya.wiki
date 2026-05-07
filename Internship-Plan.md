@@ -5,8 +5,8 @@
  
 | Days | Phase | Description |
 | -------- | -------- | ------- |
-| Monday | Data Acquisition  | Visit 5–6 laptop company websites. |
-| Tuesday | Basic Analysis | Create an Excel sheet and analyze each website from my perspective. |
+| Monday | Data Acquisition  | Visit 5–6 laptop company websites. (Lenovo, Apple, Acer, Dell, HP) |
+| Tuesday | Basic Analysis | Create an Excel sheet and analyze each website from my perspective. (Pros and Cons) |
 | Wednesday | Criteria  Scoping | Use AI websites to find research criteria. |
 | Thursday | Advanced Analysis | Re-analyze websites using these criteria and update my Excel sheet. |
 | Friday |   Final Output | Documenting of my research work. |
