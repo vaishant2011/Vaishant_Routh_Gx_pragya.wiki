@@ -11,3 +11,8 @@
 | Thursday | Advanced Analysis | Re-analyze websites using these criteria and update my Excel sheet. |
 | Friday |   Final Output | Documenting of my research work. |
 | Saturday | AI modelling | With help of sir create a personal AI website. |
+| Sunday | Completion of tasks | Finish all the tasks |
+| Monday | Uploading | Tasks will be uploaded|
+| Tuesday | Finishing | Finish uploading |
+
+
