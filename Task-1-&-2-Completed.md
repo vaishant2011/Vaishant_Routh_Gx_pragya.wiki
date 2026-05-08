@@ -13,7 +13,6 @@
 | **HP** | **I.** “Shop By Use” sections such as Home, Student, Gaming, and Business.<br><br>**II.** Good variety of products and accessories.<br><br>**III.** Organised and systematic website layout.<br><br>**IV.** “Care Pack Finder” helps find product serial numbers manually. | **I.** Website is simple and basic.<br><br>**II.** Limited use of AI systems. |
 | **Dell** | **I.** Agentic AI used to assess organizational challenges and AI deployment risks.<br><br>**II.** Shows services providing jobs to people.<br><br>**III.** Store section shows Dell store locations across India. | **I.** Limited product information.<br><br>**II.** No proper product sections for better tracking. |
 
-### Link for Task 1 -> [TASK 1 PRAGYAWORKS](url)
 
 <br>
 <br>
@@ -34,7 +33,6 @@
 | **HP** | 8.5 | 9 | 7 | 9.5 | 8.5 | 7 | 8 | 9 | 8 | 9 | **8.4** |
 | **Dell** | 9 | 9.5 | 8.5 | 9.5 | 8.5 | 8.5 | 9 | 8.5 | 9.5 | 9 | **9** |
 
-### Link for Task 2 -> [TASK 2 PRAGYAWORKS](url)
 
 <br>
 
