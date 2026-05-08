@@ -1,4 +1,11 @@
 # Recent Activity :- 
+
+### 08-05-2026 | 3:30 PM
+
+ * **Activity:** Internship Meeting 
+ * **Details:** Discussion about current progress work and about task presentation in canva.
+
+
 ***
 ### 08-05-2026 | 12:00 PM
 
