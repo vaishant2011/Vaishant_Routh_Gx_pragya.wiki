@@ -2,7 +2,7 @@
 | -------- | -------- | ------- | --------- |
 | Monday | Data Acquisition  | Visit 5–6 laptop company websites. (Lenovo, Apple, Acer, Dell, HP) | **Complete** |
 | Tuesday | Basic Analysis | Create an Excel sheet and analyze each website from my perspective. (Pros and Cons) | **Complete** |
-| Wednesday | Criteria  Scoping | Use AI websites to find research criteria. |
+| Wednesday | Criteria  Scoping | Use AI websites to find research criteria. | **Complete** |
 | Thursday | Advanced Analysis | Re-analyze websites using these criteria and update my Excel sheet. |
 | Friday |   Final Output | Documenting of my research work. |
 | Saturday  | AI modelling | With help of sir create a personal AI website. | 
