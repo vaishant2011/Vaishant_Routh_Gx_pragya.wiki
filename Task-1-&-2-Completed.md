@@ -1,8 +1,30 @@
-# Basic Website Analysis (Task 1)
+# Website Study Analysis (Task 1)
+
+## Pros and Cons of laptop selling websites (Lenovo, Apple, Acer, HP, DELL) ->
+
+***
+### The table below presents the study analysis of various laptop-selling websites based on my pros and cons:-
+
+| Brand | Pros | Cons |
+|---|---|---|
+| **Lenovo** | **I.** Shows a good and systematic range of:<br>1. Laptop varieties<br>2. Weight<br>3. Display size<br>4. Storage and customisation<br><br>**II.** Shows deep details about the products.<br><br>**III.** Has AI-powered Lenovo Business Solutions to help people's queries related to business and IT industry.<br><br>**IV.** Has a support system and a deal counter for discounts and latest product sales (Business Store).<br><br>**V.** Separate shopping sections for Gaming, Education, Business, and Creator.<br><br>**VI.** Hybrid AI Solutions showing productivity and creativity benefits.<br><br>**VII.** “About Us” section explains Lenovo’s storyline, transformation, and commitment. | **I.** Inconsistent inventory tracking.<br><br>**II.** Website is too complex.<br><br>**III.** Creating an account is compulsory to know more product information. |
+| **Apple** | **I.** Good variety of products and accessories.<br><br>**II.** Products are advertised effectively using short videos, highlights, purpose, and benefits.<br><br>**III.** Displays the superiority of MAC products.<br><br>**IV.** Easy inventory tracking. | **I.** Website looks very plain and simple.<br><br>**II.** Limited products in each category. |
+| **Acer** | **I.** Website customisation based on selected product section.<br><br>**II.** Shows Exclusive Offers & Value Picks (Deals).<br><br>**III.** Has a sustainability section about Acer’s green projects. | **I.** Website looks traditional and less attractive.<br><br>**II.** Website appears basic and simple. |
+| **HP** | **I.** “Shop By Use” sections such as Home, Student, Gaming, and Business.<br><br>**II.** Good variety of products and accessories.<br><br>**III.** Organised and systematic website layout.<br><br>**IV.** “Care Pack Finder” helps find product serial numbers manually. | **I.** Website is simple and basic.<br><br>**II.** Limited use of AI systems. |
+| **Dell** | **I.** Agentic AI used to assess organizational challenges and AI deployment risks.<br><br>**II.** Shows services providing jobs to people.<br><br>**III.** Store section shows Dell store locations across India. | **I.** Limited product information.<br><br>**II.** No proper product sections for better tracking. |
+
+
+
+<br>
+<br>
+
+# Basic Website Analysis (Task 2)
 
 ## Rating of laptop websites on the basis of my criteria (out of 10) ->
 
 ***
+### The table below presents the research analysis of various laptop-selling websites based on my criteria:-
+
 
 | Companies | Organisation | Clarity | AI-Driven | Product Diversity | Product Information | Complexity | Visual Appeal | Search Relevance | Search Responsiveness | Technical Information | Overall Average/Rating |
 |-------|-------|-------|-------|-------|-------|-------|-------|-------|--------|--------|---------|
@@ -13,16 +35,3 @@
 | **Dell** | 9 | 9.5 | 8.5 | 9.5 | 8.5 | 8.5 | 9 | 8.5 | 9.5 | 9 | 9 |
 <br>
 
-## Criteria Aspects ->
-
-***
-1. **Organisation** - The company website is wel-structured and looks systematic.
-2. **Clarity** - The visitor can understand what the site offers, why it matters to them, and what they should do next. 
-3. **AI-Driven** - The company website uses AI system for advertisement, FAQs, content etc.
-4. **Product Diversity** - The website offers a large variety of products giving visitors a choice to analyze and decide.
-5. **Product Information** - The website provides description of every product, helping visitors to have better ovrview.
-6. **Complexity** - The webite looks proffesional, very well presented and looks complex.
-7. **Visual Appeal** - The company website looks attractive and interesting.
-8. **Search Relevance** - Search results in that website are accurate.
-9. **Search Responsiveness** - Sesearches are fast and take less time.
-10. **Technical Information** - The laptop selling websites provide description of internal and specific components of every product.
