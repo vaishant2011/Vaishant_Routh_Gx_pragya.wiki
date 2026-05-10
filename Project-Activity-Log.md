@@ -3,7 +3,7 @@
 ### 10-05-2026 | 6 PM
 
  * **Activity:** Completion of task 4 
- * **Details:** Using the criterias given by AI wesites
+ * **Details:** Using the criterias given by AI websites, rated every website (Lenovo, Apple, Acer etc. ) individually out of ten. 
 
 ***
 ### 10-05-2026 | 5 PM
