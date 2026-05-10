@@ -1,5 +1,35 @@
 # Recent Activity :- 
 
+### 10-05-2026 | 6 PM
+
+ * **Activity:** Completion of task 4 
+ * **Details:** Using the criterias given by AI wesites
+
+***
+### 10-05-2026 | 5 PM
+
+ * **Activity:** Logging in 
+ * **Details:** Starting work of the day.
+
+***
+### 09-05-2026 | 1:15 PM 
+
+ * **Activity:** Logging out
+ * **Details:** Ending today's work.
+
+***
+### 09-05-2026 | 1 PM 
+
+ * **Activity:** Completion of task 3
+ * **Details:** Using chatgpt and gemini etc. found out the criterias to analyze laptop selling websites.
+
+***
+### 09-05-2026 | 12 PM 
+
+ * **Activity:** Logging in 
+ * **Details:** Starting the work of the day.
+
+***
 ### 08-05-2026 | 3:30 PM
 
  * **Activity:** Internship Meeting 
@@ -15,7 +45,7 @@
 ***
 ### 07-05-2026 | 6:00pm
 * **Activity:**  Logging out
-* **Details:** Finished with Task 2.
+* **Details:** Finished with Task 2 and ending today's work.
 
 ***
 ### 07-05-2026 | 5:00pm
