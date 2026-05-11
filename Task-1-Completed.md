@@ -1,4 +1,4 @@
-# Website Study Analysis (Task 1)https://github.com/vaishant2011/Vaishant_Routh_Gx_pragya/wiki/Task-1-Completed/_edit
+# Website Study Analysis (Task 1)
 
 ## Pros and Cons of laptop selling websites (Lenovo, Apple, Acer, HP, DELL) ->
 
