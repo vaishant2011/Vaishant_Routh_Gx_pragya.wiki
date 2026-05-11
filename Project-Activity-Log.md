@@ -1,5 +1,24 @@
 # Recent Activity :- 
 
+
+### 11-05-2026 | 1:10 PM
+
+ * **Activity:** Task 5  
+ * **Details:** Starting with the job of AI modelling.
+
+***
+### 11-05-2026 | 1:00 PM
+
+ * **Activity:** Documenting of work  
+ * **Details:** Documented and uploaded Task 1, 2, 3, 4 in the form of an excel sheet. 
+
+***
+### 11-05-2026 | 12:00 PM
+
+ * **Activity:** Logging in  
+ * **Details:** Starting work of the day.
+
+***
 ### 10-05-2026 | 6:15 PM
 
  * **Activity:** Logging out  
