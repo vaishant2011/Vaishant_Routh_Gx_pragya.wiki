@@ -31,3 +31,4 @@ Welcome to the Vaishant_Routh_Gx_pragya wiki!
 ### ⚡ Fun fact:-
 * I am a semi-finalist in Dassault Systemes ATAL Innovation Competition
 * Do basic HTML and PYTHON.
+* Solve challenging puzzles.
