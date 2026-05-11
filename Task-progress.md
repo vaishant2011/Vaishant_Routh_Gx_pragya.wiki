@@ -4,7 +4,7 @@
 | Tuesday | Basic Analysis | Create an Excel sheet and analyze each website from my perspective. (Pros and Cons) | **Complete** |
 | Wednesday | Criteria  Scoping | Use AI websites to find research criteria. | **Complete** |
 | Thursday | Advanced Analysis | Re-analyze websites using these criteria and update my Excel sheet. | **Complete** |
-| Friday |   Final Output | Documenting of my research work. |
+| Friday |   Final Output | Documenting of my research work. | **Complete** |
 | Saturday  | AI modelling | With help of mentor create a personal AI website. | 
 | Sunday | Completion of tasks | Finish all the tasks |
 | Monday | Uploading | Tasks will be uploaded|
