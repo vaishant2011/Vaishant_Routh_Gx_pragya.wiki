@@ -19,7 +19,7 @@ Use tools like ChatGPT and Google Gemini to find research criteria.
 
 ### 4. Advanced Analysis
 
-Re-analyze websites using these criteria and update my Excel sheet and also give ratings ( out of 10 ).
+Re-analyze websites using these criteria and also give ratings ( out of 10 ).
 
 ### 5. Documenting
 
