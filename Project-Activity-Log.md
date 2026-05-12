@@ -1,5 +1,23 @@
 # Recent Activity :- 
 
+### 12-05-2026 | 9:15 AM
+
+ * **Activity:** Logging out 
+ * **Details:** Ending today's work
+
+***
+### 12-05-2026 | 9:00 AM
+
+ * **Activity:** Completion of all the Tasks
+ * **Details:** Finished with personal website and other tasks.
+
+***
+### 12-05-2026 | 8:00 AM
+
+ * **Activity:** Logging in 
+ * **Details:** Starting work of the day.
+
+***
 ### 11-05-2026 | 2:00 PM
 
  * **Activity:** Logging out 
