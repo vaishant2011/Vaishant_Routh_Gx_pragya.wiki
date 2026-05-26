@@ -1,5 +1,58 @@
 # Recent Activity :- 
 
+### 16-05-2026 | 1:00 PM
+
+ * **Activity:** Logging out 
+ * **Details:** Ending today's work
+
+***
+### 16-05-2026 | 12:00 PM
+
+ * **Activity:** Finished making final ppt
+ * **Details:** Completion of final ppt
+
+***
+### 16-05-2026 | 8:00 AM
+
+ * **Activity:** Logging in 
+ * **Details:** Starting work of the day.
+
+***
+### 15-05-2026 | 1:00 PM
+
+ * **Activity:** Logging out 
+ * **Details:** Ending today's work
+
+***
+### 15-05-2026 | 11:00 AM
+
+ * **Activity:** Presentation remaking
+ * **Details:** Remaking of ppt after suggestions from sir.
+
+***
+### 15-05-2026 | 9:00 AM
+
+ * **Activity:** Logging in 
+ * **Details:** Starting work of the day.
+
+***
+### 13-05-2026 | 10:00 AM
+
+ * **Activity:** Logging out 
+ * **Details:** Ending today's work
+
+***
+### 13-05-2026 | 9:00 AM
+
+ * **Activity:** Presentation
+ * **Details:** Starting with pt making.
+***
+### 13-05-2026 | 8:00 AM
+
+ * **Activity:** Logging in 
+ * **Details:** Starting work of the day.
+
+***
 ### 12-05-2026 | 9:15 AM
 
  * **Activity:** Logging out 
