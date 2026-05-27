@@ -14,6 +14,6 @@
 | Sunday | Completion of tasks | Complete creating personal website. |
 | Monday | Design System Formatting |Create design system (md format). |
 | Tuesday | Finishing | Uploading tasks. |
-| Wednesday | Finishing | Completion of uplaoading tasks. |
+| Wednesday | Finishing | Completion of uploading tasks. |
 
 
